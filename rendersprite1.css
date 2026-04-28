@@ -1,0 +1,14 @@
+.grid-container {
+  display: grid;
+  /* repeat(auto-fill...) remplit l'espace sans créer de colonnes fantômes */
+  grid-template-columns: repeat(auto-fill, minmax(40%, 1fr));
+  gap: 0;
+  width: 100%;
+}
+
+.grid-container img {
+  /* Force l'image à prendre toute la largeur de sa cellule */
+  width: 100%; 
+  display: block;
+  object-fit: cover;
+}
