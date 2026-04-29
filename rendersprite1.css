@@ -1,7 +1,7 @@
 .grid-container {
   display: grid;
   /* repeat(auto-fill...) remplit l'espace sans créer de colonnes fantômes */
-  grid-template-columns: repeat(auto-fill, minmax(40%, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
   gap: 0;
   width: 100%;
 }
